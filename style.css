@@ -9,7 +9,7 @@
 }
 
 body {
-  background: linear-gradient(to left, darkblue, cornflowerblue);
+  background: linear-gradient(to left, red, cornflowerblue);
   background-repeat: no-repeat;
   color: white;
   height: 100vh;
